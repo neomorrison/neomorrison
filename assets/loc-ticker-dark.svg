@@ -28,7 +28,7 @@
 <text x="24" y="133" font-size="10" fill="#9ca3af" letter-spacing="1">ATH</text>
 <text x="52" y="133" font-size="11.5" font-weight="700" fill="#e5e7eb">2.32M</text>
 <text x="154" y="133" font-size="10" fill="#9ca3af" letter-spacing="1">7D</text>
-<text x="175" y="133" font-size="11.5" font-weight="700" fill="#22c55e">+52K</text>
+<text x="175" y="133" font-size="11.5" font-weight="700" fill="#22c55e">+30K</text>
 <text x="285" y="133" font-size="10" fill="#9ca3af" letter-spacing="1">YTD</text>
 <text x="312" y="133" font-size="11.5" font-weight="700" fill="#22c55e">+42,194%</text>
 <text x="415" y="133" font-size="10" fill="#9ca3af" letter-spacing="1">BEST DAY</text>
@@ -197,6 +197,6 @@
 <circle cx="510" cy="520.5" r="3.5" fill="#a855f7"/><text x="517" y="524" class="sans" font-size="11" fill="#9ca3af">CSS 1.9%</text>
 <circle cx="582" cy="520.5" r="3.5" fill="#06b6d4"/><text x="589" y="524" class="sans" font-size="11" fill="#9ca3af">SQL 0.6%</text>
 <circle cx="654" cy="520.5" r="3.5" fill="#ec4899"/><text x="661" y="524" class="sans" font-size="11" fill="#9ca3af">C# 0.2%</text>
-<text x="936" y="558" text-anchor="end" class="mono" font-size="9.5" fill="#6b7280">updated 2026-12-30 14:22 UTC · 70 repos (39 private) · replayed from git history</text>
+<text x="936" y="558" text-anchor="end" class="mono" font-size="9.5" fill="#6b7280">updated 2026-12-31 14:35 UTC · 70 repos (39 private) · replayed from git history</text>
 <text x="24" y="558" class="mono" font-size="9.5" fill="#6b7280"><tspan class="blink">█</tspan> code lines only: no lockfiles, builds, vendored or generated files</text>
 </svg>
